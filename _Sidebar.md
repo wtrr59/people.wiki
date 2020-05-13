@@ -1,1 +1,1 @@
-[내부문서](#Home)
+[내부문서](https://github.com/wtrr59/people/wiki)
